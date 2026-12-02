@@ -1,0 +1,30 @@
+SISTEMA ESCOLAR - REGISTROS
+
+REQUISITOS
+- XAMPP instalado.
+- Apache y MySQL encendidos.
+- PHP 8 o compatible con mysqli.
+
+INSTALACION
+1. Copia la carpeta Registros dentro de C:\xampp\htdocs.
+2. Abre http://localhost/phpmyadmin.
+3. Importa el archivo base_datos_sae.sql.
+4. Revisa los datos de conexion.php si tu MySQL usa otra contraseña.
+5. Abre http://localhost/Registros/login.php.
+
+ORGANIZACION
+- consultas/: un solo archivo index.php muestra listados, reportes y boletas.
+- entradas/: catalogo.php administra alumnos, profesores, materias y grupos.
+  registrar_alumno.php y registrar_profesor.php conservan el alta de cuentas.
+- procesos/: captura_calificaciones.php reúne captura individual y masiva.
+  asignar_grupo.php y asignar_materia.php son procesos distintos.
+- Los archivos de login, conexión, seguridad, SQL y paneles permanecen fuera.
+
+IMPORTANTE PARA GITHUB
+GitHub almacena los archivos, pero GitHub Pages no ejecuta PHP ni MySQL.
+Para que el profesor lo pruebe debe descargar el proyecto, instalar XAMPP,
+importar base_datos_sae.sql y abrirlo desde localhost. No debe abrir index.php
+con doble clic ni usar el enlace de GitHub como si fuera el servidor.
+
+La base de datos local de cada computadora es independiente. Para compartir
+datos también se debe entregar/exportar la base de datos, no solo el código.
